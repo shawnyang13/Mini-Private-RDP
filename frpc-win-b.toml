@@ -1,0 +1,13 @@
+serverAddr = "47.96.189.119"
+serverPort = 7000
+
+auth.method = "token"
+auth.token = "SM0DRXmBWqNuFwsi8xfVj5nHYc7UvrQo"
+
+[[proxies]]
+name = "win-b-rdp"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 3389
+remotePort = 63390
+
